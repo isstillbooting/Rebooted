@@ -35,6 +35,15 @@ These programs are made by others, and the program itself does the work. Program
 - Problems inside other apps or games
 - Files that new files have already been saved over
 
+## This PC
+<img align="right" src="screenshots/this-pc-card.png" width="200" alt="The This PC card in Rebooted's side menu">
+
+- Your Windows version, processor, graphics, memory and every drive, right in the side menu
+- Click a part to see the tools that fit it. A processor gets CPU-Z and HWiNFO, a drive gets CrystalDiskInfo and Recuva
+- Folds away when you don't need it
+
+<br clear="right">
+
 ## Screenshots
 
 **More tools: free programs, installed for you**
