@@ -1,0 +1,1 @@
+# Names to leave out of the thank-you list in Rebooted (one per line), for supporters who ask.
